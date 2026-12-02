@@ -6,7 +6,7 @@ Sources: [voice of customer](../users/voc-insights.md) (144 public data points),
 
 | # | When... | I want to... | So I can... | Evidence |
 |---|---|---|---|---|
-| J1 | a vendor invoice arrives | know if any cost changed and fix my shelf price the same day | keep my margin | Domain logic, competitor gap (invoice-to-price loop takes 24 to 36 hours at best). Thin in VoC |
+| J1 | a vendor invoice arrives | know if any cost changed and fix my shelf price the same day | keep my margin | Domain logic, competitor gap (no modern player leads with the invoice-to-price loop for independents). Thin in VoC |
 | J2 | I place an order | know what will run out and how much to buy | stop losing sales and stop over-buying | Inventory named top pain by small operators (Toast survey, see market overview). Thin in VoC |
 | J3 | a delivery is received | be sure I was billed for what arrived at the agreed cost | not pay for goods I did not get | Domain logic. Vendors sell invoice audit as a feature |
 | J4 | the week ends | see in one place how each store did and what needs me | spend my time on the store that is slipping | VoC: reporting scattered or not tying out (9 rows) |

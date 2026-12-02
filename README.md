@@ -18,7 +18,7 @@ Tillwise turns store data into a short daily list of fixes ranked by dollars, an
 | Phase | What | Where |
 |---|---|---|
 | Discovery | Domain primer and market sizing | [docs/01-discovery/market](docs/01-discovery/market) |
-| | 15 competitor profiles and a comparison matrix | [docs/01-discovery/competitors](docs/01-discovery/competitors) |
+| | 27 modern AI-first competitor profiles (Toast, YC, Dubai and Gulf) and a comparison matrix | [docs/01-discovery/competitors](docs/01-discovery/competitors) |
 | | Personas, interview guide, 144 voice-of-customer data points | [docs/01-discovery/users](docs/01-discovery/users) |
 | | Synthetic dataset analysis with charts | [docs/01-discovery/data](docs/01-discovery/data) |
 | | AI opportunity assessment, JTBD, discovery summary | [docs/01-discovery/synthesis](docs/01-discovery/synthesis) |

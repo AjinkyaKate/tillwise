@@ -2,7 +2,7 @@
 
 ## Executive summary
 
-- **Who:** owner-operators and small chains with 1 to 10 US convenience stores. They are 63% of the country's 151,975 stores and are served by tools built to report, not to act.
+- **Who:** owner-operators and small chains with 1 to 10 US convenience stores. They are 63% of the country's 151,975 stores. The new AI-first products mostly serve restaurants and grocers, and the ones that reach convenience stores require switching registers.
 - **Problem:** small, daily, invisible margin losses. Vendor costs rise on invoices and shelf prices follow late or never. Orders are placed from memory. Invoices are paid without checking.
 - **Insight:** three of the four biggest problems need arithmetic done every day, not a smarter model. AI earns its place in two spots: reading messy invoices and answering questions in plain words.
 - **Bet:** an action-first back office. A short daily list ranked by dollars, each item one approval away from fixed, plus an assistant that answers from data and asks before it changes anything.
@@ -13,7 +13,7 @@
 | Area | Output | Gate | Status |
 |---|---|---|---|
 | Domain and market | [Domain primer](../market/domain-primer.md), [market overview](../market/market-overview.md) | Sources on every key claim | Met |
-| Competitors | 15 profiles and a [comparison matrix](../competitors/comparison-matrix.md) | At least 10 | Met |
+| Competitors | 27 modern AI-first profiles (Toast, YC, Dubai and Gulf) and a [comparison matrix](../competitors/comparison-matrix.md) | At least 10 | Met |
 | Voice of customer | [144 tagged data points](../users/voc-data.csv), [insights](../users/voc-insights.md) | At least 150 | **Missed by 6.** Reddit and three review sites blocked automated access. Not padded |
 | Interviews | [Personas](../users/personas.md), [guide and survey](../users/interview-guide.md), [recruitment plan](../users/recruitment-plan.md) | At least 5 | **0 done. Flagged incomplete.** |
 | Data | [Synthetic dataset and findings](../data/README.md) | Metrics with baselines | Met |
@@ -30,8 +30,8 @@
 | 4 | Operators are short of people. Cashier turnover is above 100% a year | NACS | High |
 | 5 | Small operators name inventory as their top pain and most are raising tech spend and trying AI | Toast 2026 survey of 340 small operators | Medium (vendor survey) |
 | 6 | What owners complain about in public is the vendor: setup and support (23 rows), usability (17), cost and lock-in (13) | VoC dataset, 92% software reviews | Medium (skewed sample) |
-| 7 | Incumbents are adding AI assistants quickly, mostly for chains or as add-ons with no public price | Competitor profiles | Medium |
-| 8 | Nobody clearly owns a same-day loop from invoice cost to shelf price for independents. The best documented flow takes 24 to 36 hours and stops at data entry | Competitor profiles | Medium |
+| 7 | AI-first players are shipping assistants and agents fast, mostly for restaurants and grocers. Toast entered c-stores with fuel in September 2026. Most need their own register | Competitor profiles | Medium |
+| 8 | Nobody leads with the loop from invoice cost to shelf price for independents. Supy checks invoices against orders for restaurants, Toast's invoice scanning is in beta, Vori's reconciliation is a stated goal | Competitor profiles | Medium |
 | 9 | The target problems are measurable with data a store already has, using simple formulas | Synthetic data analysis | High for measurability. Not evidence of real-world size |
 | 10 | A weekday-average forecast is a fair baseline (32% error against 39.5% for last week's value) | Synthetic data analysis | Medium |
 
@@ -45,7 +45,7 @@
 
 **Value proposition:** Tillwise finds the money your stores are losing this week and prepares the fix. You approve it.
 
-**Positioning statement:** For independent convenience store operators with 1 to 10 stores who lose margin to late price changes, stockouts and unchecked invoices, Tillwise is an action-first back office that turns store data into a short daily list of fixes ranked by dollars. Unlike reporting suites and chain-focused AI tools, it works beside the register you already have, shows its reasoning, has a public price, and never changes anything without your approval.
+**Positioning statement:** For independent convenience store operators with 1 to 10 stores who lose margin to late price changes, stockouts and unchecked invoices, Tillwise is an action-first back office that turns store data into a short daily list of fixes ranked by dollars. Unlike platforms that make you switch registers and assistants that only report, it works beside the register you already have, shows its reasoning, has a public price, and never changes anything without your approval.
 
 **Non-goals:** replacing the register, fuel pricing, lottery and scan-data compliance, accounting, chains above 10 stores.
 
@@ -70,7 +70,7 @@ It counts only approved actions, so it measures value delivered, not alerts show
 |---|---|---|---|
 | 1 | Owners may not feel price drift as a pain | The lead feature rests on it | 5 interviews, question 3 to 5 in the guide. Kill or demote if 4 of 5 say the rep handles it |
 | 2 | Getting data in: register and invoice access | No data, no product | Start with spreadsheet import and invoice photos. First integration after a pilot |
-| 3 | Incumbents ship assistants first | Assistant alone is not a moat | Compete on the action loop, onboarding and price, not on chat |
+| 3 | Toast or Vori extend into independent c-stores | Assistant alone is not a moat | Compete on no register switch, the approval loop and clear pricing, not on chat |
 | 4 | Trust in suggestions | Unused suggestions are worth nothing | One-sentence reasons, edit before approve, track approval rate |
 | 5 | Stock numbers too poor to order from | Reorder suggestions fail | Detect phantom stock (sales stop while book stock is positive) and prompt a count |
 | 6 | Willingness to pay is unknown | SOM uses an assumed $150 per store per month | Survey question 10 and interviews |

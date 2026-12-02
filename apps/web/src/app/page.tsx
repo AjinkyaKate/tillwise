@@ -2,7 +2,7 @@ import Link from "next/link";
 import { SiteHeader } from "@/components/ui";
 
 const phases = [
-  ["1. Discovery", "Done (desk research)", "Market, 15 competitor profiles, 144 voice-of-customer data points, synthetic data analysis, AI opportunity assessment. Interviews not yet run, flagged as lower confidence.", "/discovery/01-discovery/synthesis/discovery-summary"],
+  ["1. Discovery", "Done (desk research)", "Market, 27 modern AI-first competitor profiles, 144 voice-of-customer data points, synthetic data analysis, AI opportunity assessment. Interviews not yet run, flagged as lower confidence.", "/discovery/01-discovery/synthesis/discovery-summary"],
   ["2. Delivery", "MVP live", "Roadmap scored with RICE, 3 PRDs, and a working MVP: margin leaks, reorder suggestions, invoice checks, and an assistant that confirms before acting.", "/discovery/03-roadmap/roadmap"],
   ["3. Distribution", "Drafted", "Positioning, launch plan, case study and a 3-minute demo script.", "/discovery/05-distribution/case-study"],
 ];

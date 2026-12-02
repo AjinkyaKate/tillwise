@@ -23,7 +23,7 @@ I set three rules. Every claim needs a source. If there is no source, it gets la
 What I did:
 
 - **Market.** About 152,000 convenience stores in the US, and 63% belong to companies with 10 stores or fewer. Fuel is most of the sales and a minority of the profit. The money is made inside the store.
-- **Competitors.** I profiled 15 players, from big suites to spreadsheets. Several are adding AI assistants. Most target larger chains or sell AI as an add-on with no public price.
+- **Competitors.** I profiled 27 modern, AI-first players: Toast, Y Combinator startups, and companies from Dubai and the Gulf. Most build for restaurants or grocers, most need you to switch registers, and their assistants either only report or are sold on full automation.
 - **Voice of customer.** 144 public data points, mostly software reviews. I was aiming for 150 and fell short because some sites block automated reading. I left the count as it is.
 - **Data.** I wrote a generator for a fake 3-store business with realistic problems baked in, then checked whether simple metrics could find them.
 

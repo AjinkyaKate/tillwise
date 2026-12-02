@@ -1,100 +1,112 @@
 # Competitor comparison matrix
 
-Research date: 2026-12-02. Public sources only; see the per-player files in this folder for links. Values: Yes / Partial / No / Unknown. "Unknown" means no public source was found in this pass, not that the feature is absent. Cells marked (A) are ASSUMPTIONS.
+Research date: 2026-12-02. Public sources only. Each player has its own file in this folder with links and a confidence rating.
 
-## Feature comparison
+**Scope.** The comparison set is modern, AI-first companies: Toast, Y Combinator startups, Dubai and Gulf startups, and a few other funded players of the same kind. Legacy c-store back-office and register vendors are deliberately not profiled. They still appear in the [market docs](../market/domain-primer.md) as part of the stack a store already owns, and in the [voice-of-customer data](../users/voc-insights.md) because that is the software the reviews are about.
 
-| Player | Price book | Invoice scanning / EDI | Inventory and ordering | Fuel management | Cash / shift reconciliation | Multi-store reporting | Mobile app | AI assistant / Q&A | AI forecasting | Public pricing | Target segment |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Modisoft | Yes | Yes (AI document reader) | Yes | Yes | Unknown | Yes | Yes | Yes (Sunny, Sunny Agents) | Yes (demand forecasting) | Partial (from $69/mo; AI price not public) | Independents and small chains |
-| Petrosoft CStoreOffice | Yes | Yes (EDI, plus AI and human invoice service) | Yes | Yes | Yes | Yes | Yes (Retail360) | Partial (MCP beta, AI diagnostics) | Unknown | Partial (third-party about $149/mo) | Single store to mid-size chains |
-| PDI Technologies (enterprise) | Yes | Unknown | Yes | Yes | Unknown | Yes | Unknown | Partial (PDIQ agents, beta) | Unknown | No | Mid-size to enterprise chains |
-| PDI Essentials (CSE) | Yes | Unknown | Yes | Partial | Unknown | Partial | Yes | No | No | Partial (third-party $19 to $75/store/mo) | Single store and small chains |
-| Verifone (Commander, C-Site, VBOS) | Yes | Unknown | Partial | Yes | Unknown | Yes | Yes (VBOS) | Partial (announced; help-center assistant live) | No | No | All sizes (POS layer) |
-| Gilbarco Passport | Yes | Unknown | Unknown | Yes | Unknown | Partial (Insite360) | Partial | No | Unknown | No | All sizes (POS layer) |
-| SSCS Computerized Daily Book | Yes | Partial (DSD module; EDI unconfirmed) | Yes | Yes | Yes (A) | Yes | Partial (handheld) | No | No | No | Single store to mid-size fuel retailers |
-| FTx / FasTrax | Yes | Unknown | Yes | Partial | Yes | Yes | Partial | Partial (AI assistant and help bot marketed; depth unknown) | Yes (marketed) | Yes ($0 to $299/mo tiers) | Tobacco, vape, c-store independents and chains |
-| NRS | Yes | Unknown | Yes | Partial (NRS Petro) | Unknown | Partial | Yes | No | Partial (AI product recommendations) | Yes ($19.95 to $109.95/mo) | Single-store independents |
-| Tote AI | Yes | Unknown | Partial | Yes | Partial | Yes | Unknown | Yes (HQ Genie AI) | Unknown | No | Mid-size and large chains |
-| KORONA POS | Yes | No | Yes | No | Partial | Yes | Unknown | No | No | Yes ($59 to $99/terminal/mo) | General retail, non-fuel c-stores |
-| Lightspeed Retail | Yes | Partial (AI OCR beta) | Yes | No (A) | Unknown | Yes | Partial | Yes (Lightspeed AI) | Partial (replenishment insights, agent) | Yes (sources conflict) | General specialty retail |
-| Ottimate | No | Yes (AP focus) | No | No | No | No | Yes | No | No | No | Businesses with an AP function |
-| Bodega AI | Yes | Unknown | Yes | Unknown | Unknown | Unknown | Partial | Unknown | Partial (restock and pricing insights) | No | Single-store independents via payment partners |
-| Spreadsheets and manual | Partial (in register) | No | Partial (manual) | Partial (manual logs) | Partial (paper) | No | No | No | No | Yes (near zero software cost) | Single-store owner-operators |
+"Unknown" means no public source was found, not that the feature is absent. (A) marks an assumption.
 
-## Positioning map (2x2)
+## 1. Closest to Tillwise: small retail and convenience
 
-x axis: segment, single store (left) to enterprise chain (right). y axis: AI depth, none (bottom) to AI-native (top). Placement is a judgement from public material, not a measurement.
+| Player | Origin | Segment | Needs its own register? | What the AI does | Does the AI act? | Public price |
+|---|---|---|---|---|---|---|
+| [Toast](toast.md) | Boston, public | Restaurants, now retail, grocery and c-stores with fuel | Yes | Toast IQ assistant answers from store data and edits the catalog. AI invoice scanning in beta. Marketing and scheduling agents | Yes for some. Approval stated for the marketing agent only | Partly. POS from $0 or $69/mo, IQ from $60/mo. Retail and Fuel not public |
+| [Vori](vori.md) | San Francisco, YC W20 | Independent grocers | Yes | Agents draft purchase orders and change prices. Automatic invoice reconciliation is a stated goal | Yes. Public message is automation | No |
+| [SwiftSku](swiftsku.md) | New York, YC W21 | Independent convenience stores | No, layers on top | None stated. Analytics and anomaly alerts | n/a | Third-party listings only, unverified |
+| [Tote AI](tote-ai.md) | Venture-backed, see profile | Mid-size and large convenience chains | Yes | HQ Genie answers questions on store data and runs scheduled checks | Yes, with approval for changes | No |
+| [Attain](attain.md) | San Francisco, YC W22 | Convenience stores | No | None stated. Multi-supplier ordering app | n/a | Free for stores |
+| [Kirana AI](kirana-ai.md) | New York, YC Spring 2025, acquired | Independent grocers | No (cameras) | Theft, safety and out-of-stock detection from cameras | No. Alerts | No |
+| [Bodega AI](bodega-ai.md) | Dallas | Single-store independents (convenience, liquor, smoke shops), sold through payment companies | Yes | Restock and pricing insights, per press releases | Unknown | Unknown |
+| [Rewaa](rewaa.md) | Saudi Arabia | Retail SMEs: POS, inventory, accounting | Yes | Planned. A 2025 funding round is earmarked for AI | n/a | No. 14-day trial |
+| [Dukkantek](dukkantek.md) | Dubai | Baqalas and small shops | Yes | None found. No news since 2022 | n/a | No |
 
-| | Single store to small chain (1 to 10) | Mid-size to enterprise chain |
-|---|---|---|
-| **Higher AI depth (assistant, agents, document AI)** | Modisoft (assistant, agents, document reader, forecasting). Lightspeed Retail (general retail, no fuel). Bodega AI (AI-branded, depth unclear). | Tote AI (AI-native POS, HQ Genie). PDI with PDIQ (beta). |
-| **Lower AI depth (none, or narrow helpers)** | Petrosoft (mid: MCP beta and AI helpers, moving up). FTx (mid: marketed AI features). NRS (recommendations only). PDI Essentials, SSCS, KORONA, spreadsheets. | Verifone (announced, mostly not shipped). Gilbarco Passport. Ottimate (AP-only AI). |
+## 2. Same problem, different customer: restaurants
+
+| Player | Origin | Needs its own register? | What the AI does | Does the AI act? | Public price |
+|---|---|---|---|---|---|
+| [Supy](supy.md) | Dubai | No, back of house | Reads invoices and flags price and quantity mismatches against purchase orders. "Ask Bruce" assistant. Predictive ordering in beta | No. The assistant is read-only | Yes, from $250/mo |
+| [Marble](marble.md) | New York, YC S26 | Unknown | Vision and voice inventory counts, forecasts, ordering and invoice reconciliation agents | Unknown | No |
+| [Nory](nory.md) | Ireland | Unknown | Forecasting, scheduling and ordering assistants | Unknown | No |
+| [Foodics](foodics.md) | Riyadh | Yes | Plain-language analytics agent, AI credit scoring | No. Analytics | Yes, $684 to $1,500 a year (Qatar page) |
+| [TabSense](tabsense.md) | Riyadh | Yes | Fraud detection agent, cross-sell agents, reports and inventory over WhatsApp | Unknown | No. Some agents free in 2026 |
+| [Avocado](avocado.md) | San Francisco, YC W21 | Yes | Voice or text agent in the POS that edits menus and prices | Yes | No |
+| [Kaso](kaso.md) | UAE, YC W22 | No | AI-branded procurement and group buying. Little public detail | Unknown | No |
+| [Grubtech](grubtech.md) | Dubai | No | Unknown | Unknown | No |
+| [Watermelon Ecosystem](watermelon-ecosystem.md) | Dubai | No | Unknown | Unknown | No |
+
+## 3. Adjacent: forecasting, supplier side, finance
+
+| Player | Origin | Segment | What the AI does |
+|---|---|---|---|
+| [Guac](guac.md) | New York, YC S23 | Grocery chains | Order quantity forecasts per item and store |
+| [Afresh](afresh.md) | USA | Grocery chains | Full-store ordering and inventory forecasts |
+| [Metreecs](metreecs.md) | Paris, YC F24 | Mid-size retailers | Demand forecasts for buying and reordering |
+| [Retailhub](retailhub.md) | Dubai | Grocery | Shelf photos to real-time stock data |
+| [Burnt](burnt.md) | San Francisco, YC S25 | Food distributors | Reads orders from email, calls and WhatsApp into the ERP |
+| [Stockline](stockline.md) | San Francisco and Paris, YC S25 | Food wholesalers | Order-entry agents in an AI-native ERP |
+| [Choco](choco.md) | Berlin | Distributors and restaurant buyers | Order intake agents across email, WhatsApp, voicemail |
+| [Ottimate](ottimate.md) | See profile | Accounts payable | Invoice capture and coding. Stops at the books, not the price book |
+| [Qashio](qashio.md) | Dubai | Spend management | Matches receipts to transactions, also over WhatsApp |
+
+## 4. The real default
+
+[Spreadsheets, paper and a bookkeeper](spreadsheets-and-manual.md). For many 1 to 10 store operators this is the competitor to beat on day one.
+
+## Positioning map
 
 ```mermaid
 quadrantChart
-    title C-store back office: segment vs AI depth
-    x-axis Single store --> Enterprise chain
-    y-axis No AI --> AI-native
-    quadrant-1 AI for chains
-    quadrant-2 AI for independents
-    quadrant-3 Traditional, independents
-    quadrant-4 Traditional, chains
-    Modisoft: [0.25, 0.75]
-    Petrosoft: [0.35, 0.45]
-    PDI enterprise: [0.90, 0.60]
-    PDI Essentials: [0.15, 0.10]
-    Verifone: [0.60, 0.35]
-    Gilbarco: [0.62, 0.12]
-    SSCS: [0.38, 0.06]
-    FTx: [0.30, 0.42]
-    NRS: [0.08, 0.30]
-    Tote AI: [0.80, 0.90]
-    KORONA: [0.22, 0.05]
-    Lightspeed: [0.33, 0.70]
-    Ottimate: [0.65, 0.30]
-    Bodega AI: [0.10, 0.48]
-    Spreadsheets: [0.04, 0.02]
+  title Who it serves and what the AI is allowed to do
+  x-axis Restaurants and chains --> Small retail and convenience
+  y-axis AI reports --> AI acts
+  quadrant-1 Acts, for small retail
+  quadrant-2 Acts, for restaurants and chains
+  quadrant-3 Reports, for restaurants and chains
+  quadrant-4 Reports, for small retail
+  Toast: [0.45, 0.7]
+  Vori: [0.7, 0.85]
+  Tote AI: [0.35, 0.65]
+  Avocado: [0.15, 0.75]
+  Supy: [0.15, 0.3]
+  Foodics: [0.2, 0.25]
+  SwiftSku: [0.9, 0.15]
+  Kirana AI: [0.75, 0.2]
+  Tillwise: [0.9, 0.6]
 ```
 
-## Table-stakes features
+Placement is a judgment from public material, not a measurement. Tillwise sits high on "acts" only because every action passes through an approval step.
 
-Any credible product for this buyer needs these; they do not differentiate.
+## Table stakes in this set
 
-- Price book with bulk changes and push to the register.
-- Integration with the registers stores already own, mainly Verifone Commander and Gilbarco Passport (and NCR).
-- Item-level inventory, purchasing and receiving.
-- Daily close with cash over/short and shift reports.
-- Fuel basics for gas stations: tank readings, deliveries, margin.
-- Lottery tracking and tobacco scan data.
-- Multi-store roll-up reports.
-- A mobile app for live sales and price changes.
-- Accounting hand-off, usually QuickBooks.
+- A plain-language assistant over the business's own data.
+- Invoice capture by photo or PDF.
+- Demand-based order suggestions.
+- A mobile-first experience, and for several players WhatsApp as a channel.
 
-## Differentiators seen in the market
+## Differentiators seen
 
-- Action-taking agents with approval: Modisoft Sunny Agents, Tote HQ Genie (explicit human approval for data changes), Lightspeed agent, PDIQ.
-- Invoice AI: Modisoft document reader (including email import); Petrosoft AI plus human verification with 24 to 36 hour turnaround.
-- Open AI connectivity: Petrosoft MCP beta and Verifone's planned MCP layer let customers bring their own assistant.
-- Network benchmarks: NRS recommendations built on sales from similar nearby stores.
-- Price transparency: NRS, KORONA and FTx publish prices; most c-store back offices do not.
-- POS independence: Petrosoft, SSCS and PDI Essentials sit on top of existing registers; Modisoft, NRS, FTx, Tote and Bodega AI prefer or require their own POS.
-- Fuel depth: Petrosoft and SSCS go furthest (ATG, BOL checks, SIR reports).
+| Differentiator | Who |
+|---|---|
+| Agents that change prices and place orders | Vori, Avocado, Toast (catalog edits) |
+| Named, single-purpose agents with a money figure | TabSense (fraud, cross-sell) |
+| Invoice lines checked against purchase orders | Supy (restaurants) |
+| Layer on the existing register, no hardware change | SwiftSku, Guac, Burnt, Supy |
+| WhatsApp as the working surface | TabSense, Qashio, Burnt, Choco, SwiftSku (support) |
+| Public pricing | Supy, Foodics, Toast (partly) |
+| Camera and vision inputs | Kirana AI, Retailhub, Marble |
 
 ## Gaps and white space
 
-What an AI-first tool for 1 to 10 store operators could own. Each point is an inference from the evidence above (ASSUMPTION unless a source is cited in the player files).
-
-1. POS-agnostic AI assistant for independents. The strongest shipped assistants either come with their own POS (Modisoft, Tote, Lightspeed) or target chains (Tote, PDI). Stores on Verifone or Gilbarco with a light back office have no owner-facing assistant today; Verifone's and Petrosoft's answers are beta or announced.
-2. Same-day invoice to price book loop with visible margin impact. Petrosoft's verified flow takes 24 to 36 hours; AP tools like Ottimate stop at the GL. Nobody clearly sells "photo of invoice, cost change detected, suggested new retail, one tap to confirm" in minutes for small operators.
-3. Confirmed actions with a clear audit trail as the core UX. Tote states approval rules plainly; Modisoft's agent guardrails are not described publicly. Trust design (preview, confirm, undo, log) is an open positioning lane for independents.
-4. Transparent, self-serve pricing for AI. No c-store vendor publishes what its AI costs. NRS and KORONA show that published pricing wins small-operator attention.
-5. Answers that explain "why", across fuel and inside sales together. Existing tools report; few explain shrink, cash shortages or margin drops in plain language for an owner without an analyst.
-6. Onboarding from spreadsheets and paper. Many independents still run on manual methods (vendor-reported, not quantified). A tool that ingests existing spreadsheets, PDFs and register reports without a hardware swap lowers the switching cost that every POS-led competitor imposes.
-7. Verifiable quality. Public review samples for most c-store back offices are tiny or polarised (support, freezing, sync issues recur). Publishing accuracy numbers for invoice extraction and answer correctness would be a differentiator in itself.
+1. **Convenience stores are underserved by AI-first products.** Most funded players target restaurants or grocers. In convenience, SwiftSku states no AI, Attain is ordering only, Tote AI serves chains, and Toast arrived in September 2026 and requires switching registers.
+2. **Cost increase to shelf price is nobody's headline.** Supy checks invoices against orders for restaurants. Toast's invoice scanning is in beta. Vori's reconciliation is a goal. None of them frames the loop as "your vendor raised the cost, here is the weekly loss, here is the new price".
+3. **Approval as the main promise.** Assistants in this set are either read-only (Supy, Foodics) or sold on automation (Vori). Tote AI requires approval for changes but sells to chains. "It prepares, you approve" is open positioning for small operators.
+4. **No register switch.** Toast, Vori, Tote AI, Bodega AI, Avocado, Foodics, TabSense and Rewaa all need their own register. For a store tied to a fuel-brand register, that is a hard no.
+5. **Clear price and easy exit.** Most pricing is "contact sales". Toast faces an FTC case over fees and cancellation, which makes trust a weak point for the largest player.
 
 ## Caveats
 
-- Several review sites (Capterra, GetApp, Software Advice, TrendHunter) blocked direct fetch, so review themes are thinner than ideal and some figures come from search snippets.
-- AI claims are largely from vendor pages and press releases and were not tested hands-on.
-- "StoreLytics" was searched for and no such c-store product was found.
+- Toast's own pages blocked automated access. Its details come from trade press and search summaries.
+- Few independent user reviews were found for any player. "What users say" is thin across the set.
+- "No YC record found" for Gulf companies rests on searches, not a full directory check. Only Kaso (W22) was confirmed.
+- Founding years, some headquarters and several AI features could not be verified and are marked Unknown in the profiles.
+- Region summaries with the lessons from each research pass: [Toast and YC](summary-toast-yc.md), [Dubai and the Gulf](summary-dubai-gulf.md).

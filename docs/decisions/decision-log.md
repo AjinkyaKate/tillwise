@@ -19,3 +19,4 @@ One line per decision: what, why, what else was considered.
 | 2026-12-02 | Provider-agnostic model calls with a non-AI fallback ([ADR 003](../04-delivery/architecture.md)) | Zero budget, demo must always work, CI needs no key | Vercel AI SDK with a single provider |
 | 2026-12-02 | npm instead of pnpm, hand-written components instead of shadcn/ui, no Playwright yet | Fewer moving parts in one day. Each is easy to add later | The default stack as written |
 | 2026-12-02 | Fuel, lottery and accounting are non-goals | Incumbents are strong there and the wedge does not need them | A full back-office suite |
+| 2026-12-02 | Replace the legacy c-store vendor profiles with a modern AI-first comparison set: Toast, YC startups, Dubai and Gulf startups | Ajinkya's call. The product is positioned against where the market is going, not against incumbent suites | Keep both sets side by side |

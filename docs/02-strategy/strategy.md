@@ -2,7 +2,7 @@
 
 ## Positioning
 
-For independent convenience store operators with 1 to 10 stores who lose margin to late price changes, stockouts and unchecked invoices, **Tillwise** is an action-first back office that turns store data into a short daily list of fixes ranked by dollars. Unlike reporting suites and chain-focused AI tools, it works beside the register you already have, shows its reasoning, has a public price, and never changes anything without your approval.
+For independent convenience store operators with 1 to 10 stores who lose margin to late price changes, stockouts and unchecked invoices, **Tillwise** is an action-first back office that turns store data into a short daily list of fixes ranked by dollars. Unlike platforms that make you switch registers and assistants that only report, it works beside the register you already have, shows its reasoning, has a public price, and never changes anything without your approval.
 
 ## Value proposition by persona
 
@@ -20,21 +20,22 @@ For independent convenience store operators with 1 to 10 stores who lose margin 
 | Segment | 2 to 10 stores first, single stores welcome | Pain multiplies, buyer has time to evaluate, one sale covers several stores |
 | Wedge | Margin leaks from cost changes | Clear dollar figure, weak competitor coverage, simple to compute |
 | Not competing on | Register, fuel, lottery, accounting | Incumbents are strong and switching cost is high |
-| Differentiators | Action loop with approval, reasons on every suggestion, quick start beside the existing register, public pricing | Maps to the top public complaints: setup, usability, hidden cost |
+| Differentiators | Action loop with approval, reasons on every suggestion, no register switch, public pricing | Maps to the top public complaints (setup, usability, hidden cost) and to the gaps in the modern competitor set |
 | AI stance | Rules where arithmetic works, models where input is messy, approval always | Trust is the scarce resource with this buyer |
 
 ## Competitive view
 
 Full detail in the [comparison matrix](../01-discovery/competitors/comparison-matrix.md).
 
-- **Incumbent suites** cover everything and report on it. Strength: depth and register integrations. Opening: they are heavy to set up and sell AI as an add-on without a public price.
-- **Register vendors** own the data at the counter. They are partners more than competitors for a product that sits beside them.
-- **Chain-focused AI tools** show the assistant pattern works, with approval before changes. They target larger chains.
+- **Toast** is the well-funded platform moving into this market (retail, then c-stores with fuel in September 2026). Strength: brand, payments, a shipping assistant. Opening: it requires switching register and payments, and it faces an FTC case over fees and cancellation.
+- **Vori and SwiftSku** are the closest startups. Vori has agents that act, for grocers, on its own register. SwiftSku is already in convenience stores on top of existing registers, with no stated AI and no invoice checks.
+- **Restaurant-first tools** (Supy, Marble, Nory, Foodics, TabSense) show the patterns that work: invoice-to-order checks, named single-purpose agents with a money figure, WhatsApp as the surface, public pricing.
+- **Tote AI** shows the assistant-with-approval pattern works in convenience, for chains.
 - **Spreadsheets and the bookkeeper** are the real default for many small operators. The product must be easier than a spreadsheet on day one.
 
 ## Pricing hypothesis
 
-ASSUMPTION, to be tested in interviews: $99 per store per month, flat, public on the website, month to month, no setup fee. Anchors: public list prices in this market range from about $29 to $249 per store per month, and the market sizing used $150.
+ASSUMPTION, to be tested in interviews: $99 per store per month, flat, public on the website, month to month, no setup fee. Anchors: public list prices in this market range from about $29 to $249 per store per month, the market sizing used $150, Supy starts at $250 a month for restaurants and Toast's assistant add-on starts at $60 a month.
 
 The product should pay for itself visibly. On the synthetic data, approved fixes are worth roughly $390 per store per week (margin leak $100, invoice credits $135, stockout profit $156). Real stores will differ, and the pilot's job is to measure this.
 
