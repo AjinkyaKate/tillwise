@@ -4,7 +4,7 @@
 
 A portfolio project that runs a full product cycle in public: discovery, delivery, distribution. Built with public sources and synthetic data only.
 
-- **Live demo:** _added after first deploy_
+- **Live demo:** https://tillwise-phi.vercel.app
 - **Start reading:** [Discovery summary](docs/01-discovery/synthesis/discovery-summary.md) · [Roadmap](docs/03-roadmap/roadmap.md) · [Case study](docs/05-distribution/case-study.md)
 
 ## The idea in 30 seconds

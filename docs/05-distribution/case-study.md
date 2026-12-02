@@ -72,7 +72,7 @@ What I did:
 
 ## Links
 
-- Live demo: [[fill: Vercel URL]]
+- Live demo: https://tillwise-phi.vercel.app
 - Repo: https://github.com/AjinkyaKate/tillwise
 - Start with: [discovery summary](../01-discovery/synthesis/discovery-summary.md), [roadmap](../03-roadmap/roadmap.md), [AI opportunities](../01-discovery/synthesis/ai-opportunities.md)
 
