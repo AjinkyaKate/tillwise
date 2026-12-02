@@ -7,7 +7,7 @@ These are hypotheses built from public reviews, trade press and domain research.
 | | |
 |---|---|
 | Stores | 1 to 2, usually with fuel. Works the counter several shifts a week |
-| Tools | Register from the fuel brand (Verifone or Gilbarco), a back-office subscription or a spreadsheet, QuickBooks through a bookkeeper |
+| Tools | Register supplied through the fuel brand, a back-office subscription or a spreadsheet, QuickBooks through a bookkeeper |
 | Day | Opens, counts the drawer, receives deliveries, orders from vendor reps, does paperwork after close |
 | Jobs | Keep shelves full, keep prices right, know if he made money this week, stop theft |
 | Pains | Paperwork eats evenings. Finds cost increases weeks late. Does not trust inventory numbers. Software support is slow and setup was painful |

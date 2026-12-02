@@ -60,7 +60,7 @@ Discount: compliments, "I would definitely use that", and anything in the future
 
 1. How many stores do you own or manage? (1 / 2 to 5 / 6 to 10 / more than 10)
 2. Your role? (owner / manager / bookkeeper / other)
-3. Which register do you use? (Verifone / Gilbarco / NCR / Clover or Square / other)
+3. Which register do you use? (the fuel brand's register / a cloud register such as Toast, Clover or Square / other, please name it)
 4. Which back-office tool? (name / spreadsheet / paper / none)
 5. Last month, how many times did you update shelf prices because a cost changed? (0 / 1 to 5 / 6 to 20 / more)
 6. How do you usually find out a vendor cost went up? (rep tells me / I spot it on the invoice / software alerts me / at month end / I don't)

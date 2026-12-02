@@ -7,7 +7,7 @@ Last updated: 2026-12-02
 | Phase | Status |
 |---|---|
 | Step 0: Setup | Done except the Project board. Live at https://tillwise-phi.vercel.app. See [setup checklist](docs/setup-checklist.md) |
-| Step 1: Discovery | Desk research done. Interviews not started. Synthesis awaiting review |
+| Step 1: Discovery | Desk research done and reworked around modern AI-first players (27 profiles, 282 voice-of-customer rows). Interviews not started. Synthesis awaiting review |
 | Step 2: Roadmap | Done. Awaiting review |
 | Step 3: Delivery | MVP (modules M1 to M3) live. CI green |
 | Phase 3: Distribution | Launch plan, case study draft and demo script written |

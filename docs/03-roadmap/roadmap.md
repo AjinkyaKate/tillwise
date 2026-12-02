@@ -13,12 +13,12 @@ Built only from discovery output. Every feature links to a job in the [JTBD and 
 | F5 | AI invoice capture from photo or PDF | J1, J3 | Paper invoices are the entry point for F1 and F2 |
 | F6 | Daily digest by email or text | J4 | Owners are on the floor, not at a desk. ASSUMPTION |
 | F7 | Slow mover report | J2 | Data finding 5 |
-| F8 | Shrink outlier flags | J5 | VoC inventory accuracy (8 rows, most severe), data finding 4 |
+| F8 | Shrink outlier flags | J5 | VoC inventory accuracy (11 negative rows, high severity), data finding 4 |
 | F9 | First register integration | J6 | Data access is the biggest delivery risk |
 | F10 | ML demand forecast | J2 | Baseline error 32%. Needs real history |
 | F11 | Price recommendations beyond cost pass-through | J1 | Speculative |
-| F12 | Lottery reconciliation | n/a | VoC: 5 rows, severe for those affected |
-| F13 | Guided start: spreadsheet import, no register change | J6, J7 | VoC top theme (23 rows) |
+| F12 | Lottery reconciliation | n/a | VoC: 5 negative rows, severe for those affected |
+| F13 | Guided start: spreadsheet import, no register change | J6, J7 | VoC top two themes: support and onboarding (52 negative rows), fees and contracts (42) |
 
 ## 2. RICE scoring
 

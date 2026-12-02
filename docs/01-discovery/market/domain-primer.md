@@ -174,7 +174,7 @@ Where it hurts: duplicate and dirty items, wrong tax or age flags, shelf tag not
 | Claim | Evidence | Source | Source date | Confidence |
 |---|---|---|---|---|
 | There is an industry standard for POS to back office data exchange | Conexxus maintains the POS/Back Office NAXML standard and is planning a 4.0 revision with JSON and API support | [Conexxus POS/Back Office Committee](https://conexxus.org/groups/pos-back-office-committee) | Accessed 2026-12-02 | High |
-| Price book maintenance is exchanged as separate documents (items, merchandise codes, mix-match, combos) | Public help documentation from a back office vendor describing the NAXML maintenance documents | [Petrosoft help, NAXML maintenance](https://help.petrosoftinc.com/Content/Business_Documents/naxml/naxml_api.htm) | Accessed 2026-12-02 | Medium |
+| Price book maintenance is exchanged as separate documents (items, merchandise codes, mix-match, combos) | Public help documentation from a back office vendor describing the NAXML maintenance documents | [Back-office vendor help page, NAXML maintenance](https://help.petrosoftinc.com/Content/Business_Documents/naxml/naxml_api.htm) | Accessed 2026-12-02 | Medium |
 
 ### 2.5 Cash and shift reports
 
@@ -213,11 +213,11 @@ Where it hurts: re-keying the same numbers three times (POS, spreadsheet, accoun
 
 | Claim | Evidence | Source | Source date | Confidence |
 |---|---|---|---|---|
-| Programs run with Altria, R.J. Reynolds and ITG Brands and need item-level data sent through a certified provider | Public explainer from a POS vendor | [KORONA POS, tobacco scan data programs](https://koronapos.com/blog/tobacco-scan-data-programs/) | 2026-09-11 | Medium (vendor blog) |
+| Programs run with Altria, R.J. Reynolds and ITG Brands and need item-level data sent through a certified provider | Public explainer from a POS vendor | [Register vendor explainer, tobacco scan data programs](https://koronapos.com/blog/tobacco-scan-data-programs/) | 2026-09-11 | Medium (vendor blog) |
 | Most retailers submit weekly and are paid monthly | Same | Same | 2026-09-11 | Medium |
-| Altria's program is tiered (Tiers 1 to 4). Higher tiers need loyalty and age verification, not just data | Skupos help centre, FTx update | [Skupos, Altria DTP overview](https://help.skupos.com/en/articles/9465516-altria-s-digital-trade-program-dtp-overview), [FTx, Altria update 2026](https://goftx.com/news/altria-scan-data-update-2026/) | Accessed 2026-12-02 | Medium |
-| Mis-coded promotions are the main reason payments are rejected | Same KORONA explainer | KORONA link above | 2026-09-11 | Low to medium (single vendor claim) |
-| A mid-sized store might net about $150 to $200 a month from scan data | Vendor illustration, manufacturers publish no rate card | KORONA link above | 2026-09-11 | Low |
+| Altria's program is tiered (Tiers 1 to 4). Higher tiers need loyalty and age verification, not just data | Scan-data provider help page and a vendor news update | [Scan-data provider, Altria DTP overview](https://help.skupos.com/en/articles/9465516-altria-s-digital-trade-program-dtp-overview), [Vendor update, Altria 2026](https://goftx.com/news/altria-scan-data-update-2026/) | Accessed 2026-12-02 | Medium |
+| Mis-coded promotions are the main reason payments are rejected | Same vendor explainer | Explainer link above | 2026-09-11 | Low to medium (single vendor claim) |
+| A mid-sized store might net about $150 to $200 a month from scan data | Vendor illustration, manufacturers publish no rate card | Explainer link above | 2026-09-11 | Low |
 
 **Lottery**: weekly settlement by bank sweep, pack activation and ticket-number counts, state rules on payouts and reporting. See 1.3 for commission rates.
 
@@ -242,11 +242,12 @@ ASSUMPTION: operators with 2 to 10 stores usually have no dedicated price book o
 
 | Layer | Examples | What it does | Evidence and source | Confidence |
 |---|---|---|---|---|
-| POS and site controller | Verifone Commander, Gilbarco Passport, NCR Voyix, plus cloud POS aimed at independents | Rings sales, controls pumps, takes cards, holds the live price book | Verifone says Commander runs at 55,000+ sites and about 40% of US c-stores. This is a vendor claim. [Verifone](https://www.verifone.com/commander/home). No public install number found for Gilbarco Passport | Medium for Verifone claim, low for market share overall |
-| Back office software | PDI, Petrosoft CStoreOffice, CStore Essentials, CoreVue, Modisoft and others | Price book, invoices, inventory, daily reports, sometimes scan data and accounting export | Public pricing on review sites. See market-overview.md section 1 | Medium |
+| Register and site controller | Fuel-brand registers that also control the pumps, plus newer cloud registers aimed at independents | Rings sales, controls pumps, takes cards, holds the live price book | The largest register vendor says its controller runs at 55,000+ sites, about 40% of US c-stores. This is a vendor claim ([source](https://www.verifone.com/commander/home)). No public install numbers were found for the others | Medium for the claim, low for market share overall |
+| Legacy back-office software | Subscription suites sold per store, usually paired with a fuel-brand register | Price book, invoices, inventory, daily reports, sometimes scan data and accounting export | Public pricing on review sites. See market-overview.md section 1 | Medium |
+| Modern AI-first platforms | Toast (entered c-stores with fuel in September 2026), Vori, SwiftSku, Tote AI and others | Assistants over store data, agents that draft orders and price changes, invoice capture. Most require their own register | See the [competitor comparison matrix](../competitors/comparison-matrix.md) | Medium |
 | Fuel controller and ATG | Veeder-Root TLS consoles and similar | ATG (automatic tank gauge) measures tank levels, water and leaks. Feeds fuel inventory reconciliation | General practice. No source fetched today | Medium |
 | Wholesaler portals | McLane, Core-Mark and regional distributor ordering sites and handhelds | Ordering, item files, electronic invoices | General practice | Medium |
-| Scan data providers | Specialist providers and POS-bundled services | Format and submit tobacco scan data files | [KORONA explainer](https://koronapos.com/blog/tobacco-scan-data-programs/) | Medium |
+| Scan data providers | Specialist providers and POS-bundled services | Format and submit tobacco scan data files | [vendor explainer](https://koronapos.com/blog/tobacco-scan-data-programs/) | Medium |
 | Accounting | QuickBooks is common for small operators | General ledger, accounts payable, payroll export | ASSUMPTION. Validation task: ask 10 operators what accounting tool their bookkeeper uses | Low |
 | Loyalty and payments | Fuel brand loyalty, tobacco loyalty, card processor portals | Discounts, settlement reports | General practice | Medium |
 | Data standard | Conexxus NAXML | Common file format between POS and back office | [Conexxus](https://conexxus.org/groups/pos-back-office-committee) | High |
@@ -308,7 +309,7 @@ The roles table itself is general practice (confidence medium). Validation task:
 ## 6. What could not be verified
 
 - Current category gross margin percentages for cigarettes and packaged beverages. The only public figures found are from older NACS-based trade articles. The current numbers sit in the paid NACS State of the Industry Report.
-- Independent POS market share. Only Verifone's own claim was found.
+- Independent register market share. Only one vendor's own claim was found.
 - Time spent per week on invoices, price book and shift reports. All marked ASSUMPTION above.
 - Current lottery commission rates for every state. Only a handful of state examples were checked, some from 2020 to 2021.
 - Whether "single-store operators" are 60% or 63% of stores. See market-overview.md section 1 for the note on this.

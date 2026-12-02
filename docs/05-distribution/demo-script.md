@@ -5,7 +5,7 @@ Record at 1280 wide. Keep the cursor slow. Say less than you think you need to.
 | Time | Screen | Say |
 |---|---|---|
 | 0:00 | Landing page | "This is Tillwise. A back office for small convenience store operators. I built it to show a full product cycle: discovery, delivery and distribution. All the data is synthetic." |
-| 0:15 | `/discovery`, open the discovery summary | "It started with research. Market, 27 modern AI-first competitors from Toast to YC and Dubai startups, 144 public customer data points. Every claim has a source. The biggest thing I learned: owners lose margin in small ways nobody sees, and most tools answer with reports." |
+| 0:15 | `/discovery`, open the discovery summary | "It started with research. Market, 27 modern AI-first competitors from Toast to YC and Dubai startups, 282 public customer data points. Every claim has a source. The biggest thing I learned: owners lose margin in small ways nobody sees, and most tools answer with reports." |
 | 0:40 | `/app` Overview | "So the home screen is not a dashboard. It is a to-do list in dollars. Three stores are leaking about $299 a week because costs went up and shelf prices did not." |
 | 0:55 | Margin leaks, filter S02 | "Maple Street never passed on a cigarette price increase. Here is each product, the cost change, what it is costing per week and a suggested price." |
 | 1:10 | Click "Update price", then Approve | "I approve it. Nothing changes without that click." |

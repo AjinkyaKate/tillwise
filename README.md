@@ -19,7 +19,7 @@ Tillwise turns store data into a short daily list of fixes ranked by dollars, an
 |---|---|---|
 | Discovery | Domain primer and market sizing | [docs/01-discovery/market](docs/01-discovery/market) |
 | | 27 modern AI-first competitor profiles (Toast, YC, Dubai and Gulf) and a comparison matrix | [docs/01-discovery/competitors](docs/01-discovery/competitors) |
-| | Personas, interview guide, 144 voice-of-customer data points | [docs/01-discovery/users](docs/01-discovery/users) |
+| | Personas, interview guide, 282 voice-of-customer data points | [docs/01-discovery/users](docs/01-discovery/users) |
 | | Synthetic dataset analysis with charts | [docs/01-discovery/data](docs/01-discovery/data) |
 | | AI opportunity assessment, JTBD, discovery summary | [docs/01-discovery/synthesis](docs/01-discovery/synthesis) |
 | Strategy | Positioning, north-star metric, OKRs | [docs/02-strategy](docs/02-strategy) |
@@ -72,7 +72,7 @@ node docs/01-discovery/data/analyze.ts
 
 - **No user interviews yet.** Guides and outreach scripts are ready. User findings are hypotheses.
 - **Synthetic data.** It shows the problems are measurable, not how large they are in real stores.
-- **144 of a planned 150 voice-of-customer data points.** Some sources blocked access. The count was not padded.
+- **Voice-of-customer data is skewed.** 282 real data points, but 84% are software reviews, three quarters of the modern-player rows are about Toast, and Reddit and several review sites blocked access.
 - **No database, login or register integration.** See [ADR 001](docs/04-delivery/architecture.md).
 
 ## Ground rules

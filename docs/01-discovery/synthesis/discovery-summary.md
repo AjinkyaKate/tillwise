@@ -6,7 +6,7 @@
 - **Problem:** small, daily, invisible margin losses. Vendor costs rise on invoices and shelf prices follow late or never. Orders are placed from memory. Invoices are paid without checking.
 - **Insight:** three of the four biggest problems need arithmetic done every day, not a smarter model. AI earns its place in two spots: reading messy invoices and answering questions in plain words.
 - **Bet:** an action-first back office. A short daily list ranked by dollars, each item one approval away from fixed, plus an assistant that answers from data and asks before it changes anything.
-- **Confidence:** medium on the market and the competitor gap, **low on whether owners feel the price-drift pain**, because no interviews have been run and public reviews barely mention it. That is the first thing to validate.
+- **Confidence:** medium on the market and the competitor gap, **low on whether owners feel the price-drift pain**, because no interviews have been run and public reviews barely mention it (2 negative rows out of 192). That is the first thing to validate.
 
 ## What was done
 
@@ -14,7 +14,7 @@
 |---|---|---|---|
 | Domain and market | [Domain primer](../market/domain-primer.md), [market overview](../market/market-overview.md) | Sources on every key claim | Met |
 | Competitors | 27 modern AI-first profiles (Toast, YC, Dubai and Gulf) and a [comparison matrix](../competitors/comparison-matrix.md) | At least 10 | Met |
-| Voice of customer | [144 tagged data points](../users/voc-data.csv), [insights](../users/voc-insights.md) | At least 150 | **Missed by 6.** Reddit and three review sites blocked automated access. Not padded |
+| Voice of customer | [282 tagged data points](../users/voc-data.csv) (132 on legacy tools, 126 on modern players, 24 general), [insights](../users/voc-insights.md) | At least 150 | Met on count. **Skewed:** 84% reviews, 95 of the 126 modern rows are about Toast, Reddit and several review sites blocked |
 | Interviews | [Personas](../users/personas.md), [guide and survey](../users/interview-guide.md), [recruitment plan](../users/recruitment-plan.md) | At least 5 | **0 done. Flagged incomplete.** |
 | Data | [Synthetic dataset and findings](../data/README.md) | Metrics with baselines | Met |
 | AI assessment | [AI opportunities](ai-opportunities.md) | Eval approach per feature | Met |
@@ -29,7 +29,8 @@
 | 3 | Category mix is shifting under operators: cigarettes sell at about 15% margin and volumes are falling, foodservice is 28.5% of in-store sales and 38.9% of in-store profit | NACS, manufacturer reports | Medium (some figures older) |
 | 4 | Operators are short of people. Cashier turnover is above 100% a year | NACS | High |
 | 5 | Small operators name inventory as their top pain and most are raising tech spend and trying AI | Toast 2026 survey of 340 small operators | Medium (vendor survey) |
-| 6 | What owners complain about in public is the vendor: setup and support (23 rows), usability (17), cost and lock-in (13) | VoC dataset, 92% software reviews | Medium (skewed sample) |
+| 6 | What operators complain about in public is the vendor, for old and new tools alike: support and onboarding (52 negative rows), cost, fees and contracts (42), usability and fit (25). For modern players, fees and contracts rank first | VoC dataset, 282 rows | Medium (skewed sample) |
+| 6b | No operator review mentions an AI feature. Surveys show operators are cautious about AI and want a person kept in the loop | VoC dataset, 15 AI rows, two surveys | Medium on the mood, low on specifics |
 | 7 | AI-first players are shipping assistants and agents fast, mostly for restaurants and grocers. Toast entered c-stores with fuel in September 2026. Most need their own register | Competitor profiles | Medium |
 | 8 | Nobody leads with the loop from invoice cost to shelf price for independents. Supy checks invoices against orders for restaurants, Toast's invoice scanning is in beta, Vori's reconciliation is a stated goal | Competitor profiles | Medium |
 | 9 | The target problems are measurable with data a store already has, using simple formulas | Synthetic data analysis | High for measurability. Not evidence of real-world size |

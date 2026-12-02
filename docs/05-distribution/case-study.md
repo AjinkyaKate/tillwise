@@ -24,12 +24,12 @@ What I did:
 
 - **Market.** About 152,000 convenience stores in the US, and 63% belong to companies with 10 stores or fewer. Fuel is most of the sales and a minority of the profit. The money is made inside the store.
 - **Competitors.** I profiled 27 modern, AI-first players: Toast, Y Combinator startups, and companies from Dubai and the Gulf. Most build for restaurants or grocers, most need you to switch registers, and their assistants either only report or are sold on full automation.
-- **Voice of customer.** 144 public data points, mostly software reviews. I was aiming for 150 and fell short because some sites block automated reading. I left the count as it is.
+- **Voice of customer.** 282 public data points: 132 about the older tools stores use today, 126 about the modern players, the rest from trade press. It is skewed. Three quarters of the modern rows are about Toast, and several sites block automated reading, so I say that in the docs.
 - **Data.** I wrote a generator for a fake 3-store business with realistic problems baked in, then checked whether simple metrics could find them.
 
 ## What surprised me
 
-**The loudest complaints were not about the problem I planned to solve.** Owners writing reviews complain about setup, support and surprise fees. Almost nobody writes about missed price changes. That makes sense, since you do not complain about a loss you cannot see. But it also means my main bet is not proven by what owners say in public. I wrote that down as the top risk instead of hiding it.
+**The loudest complaints were not about the problem I planned to solve.** Owners writing reviews complain about support, fees and contracts, and setup. That holds for the older tools and for the modern ones. Almost nobody writes about missed price changes, and not one review mentions an AI feature. That makes sense, since you do not complain about a loss you cannot see. But it also means my main bet is not proven by what owners say in public. I wrote that down as the top risk instead of hiding it.
 
 **Three of the four biggest problems did not need AI.** Catching a cost increase is a comparison. Checking an invoice is arithmetic. A reorder list is an average. What was missing was not intelligence. It was someone doing the math every day and turning it into a button.
 
