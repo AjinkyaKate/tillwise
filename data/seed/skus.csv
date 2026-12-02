@@ -1,0 +1,119 @@
+id,name,category,vendor,cost,retail,pack
+K1000,Redwood Kings Box,Cigarettes,V01,8.1,9.49,10
+K1001,Redwood Gold 100s,Cigarettes,V01,8.1,9.49,10
+K1002,Redwood Menthol Box,Cigarettes,V01,8.1,9.59,10
+K1003,Harbor Lights Red,Cigarettes,V01,7.2,8.49,10
+K1004,Harbor Lights Blue,Cigarettes,V01,7.2,8.49,10
+K1005,Harbor Lights Menthol,Cigarettes,V01,7.2,8.49,10
+K1006,Summit Full Flavor,Cigarettes,V01,6.4,7.49,10
+K1007,Summit Smooth 100s,Cigarettes,V01,6.4,7.49,10
+K1008,Canyon Value Red,Cigarettes,V01,5.3,6.29,10
+K1009,Canyon Value Menthol,Cigarettes,V01,5.3,6.19,10
+K1010,Canyon Value Gold,Cigarettes,V01,5.3,6.19,10
+K1011,Ironwood Non-Filter,Cigarettes,V01,7.6,8.99,10
+K1012,Timberline Long Cut Wintergreen,Other tobacco,V01,4.9,6.99,5
+K1013,Timberline Long Cut Mint,Other tobacco,V01,4.9,6.79,5
+K1014,Timberline Pouches,Other tobacco,V01,5.1,6.99,5
+K1015,Dockside Cigarillos 2pk Sweet,Other tobacco,V01,0.82,1.19,30
+K1016,Dockside Cigarillos 2pk Grape,Other tobacco,V01,0.82,1.19,30
+K1017,Dockside Cigarillos 2pk Natural,Other tobacco,V01,0.82,1.19,30
+K1018,Nimbus Nicotine Pouch 6mg,Other tobacco,V01,3.9,5.29,5
+K1019,Nimbus Nicotine Pouch 3mg,Other tobacco,V01,3.9,5.49,5
+K1020,Old Mill Pipe Tobacco 1.5oz,Other tobacco,V01,3.1,4.49,6
+K1021,Ridgeline Cola 20oz,Packaged beverages,V02,1.22,1.99,24
+K1022,Ridgeline Diet Cola 20oz,Packaged beverages,V02,1.22,1.99,24
+K1023,Ridgeline Lemon-Lime 20oz,Packaged beverages,V02,1.22,1.99,24
+K1024,Ridgeline Orange 20oz,Packaged beverages,V02,1.22,1.99,24
+K1025,Clearfall Water 1L,Packaged beverages,V02,0.78,1.29,12
+K1026,Clearfall Water 20oz,Packaged beverages,V02,0.42,0.79,24
+K1027,Clearfall Sparkling Lime,Packaged beverages,V02,0.95,1.59,12
+K1028,Peak Sport Drink Blue 28oz,Packaged beverages,V02,1.28,2.09,12
+K1029,Peak Sport Drink Red 28oz,Packaged beverages,V02,1.28,1.99,12
+K1030,Peak Sport Drink Lemon 28oz,Packaged beverages,V02,1.28,2.09,12
+K1031,Sunvale Sweet Tea 18oz,Packaged beverages,V02,1.18,1.99,12
+K1032,Sunvale Unsweet Tea 18oz,Packaged beverages,V02,1.18,1.99,12
+K1033,Sunvale Lemonade 18oz,Packaged beverages,V02,1.18,1.99,12
+K1034,Brewline Cold Coffee Mocha,Packaged beverages,V02,1.72,2.79,12
+K1035,Brewline Cold Coffee Vanilla,Packaged beverages,V02,1.72,2.79,12
+K1036,Orchard Apple Juice 15oz,Packaged beverages,V02,1.31,2.09,12
+K1037,Orchard Orange Juice 15oz,Packaged beverages,V02,1.31,2.09,12
+K1038,Ridgeline Cola 2L,Packaged beverages,V02,1.48,2.49,8
+K1039,Voltra Original 16oz,Energy drinks,V02,1.92,3.09,24
+K1040,Voltra Zero 16oz,Energy drinks,V02,1.92,2.99,24
+K1041,Voltra Tropical 16oz,Energy drinks,V02,1.92,3.09,24
+K1042,Kestrel Energy 12oz,Energy drinks,V02,1.84,2.99,24
+K1043,Kestrel Sugar Free 12oz,Energy drinks,V02,1.84,2.99,24
+K1044,Apex Charge Berry 16oz,Energy drinks,V02,1.66,2.79,12
+K1045,Apex Charge Citrus 16oz,Energy drinks,V02,1.66,2.79,12
+K1046,Voltra Shot 2oz,Energy drinks,V02,1.74,2.79,12
+K1047,Brazos Light 12pk Can,Beer,V03,11.6,14.49,2
+K1048,Brazos Light 24oz Can,Beer,V03,2.02,2.59,12
+K1049,Brazos Lager 12pk Can,Beer,V03,11.6,14.49,2
+K1050,Pecos Gold 6pk Bottle,Beer,V03,7.4,9.19,4
+K1051,Pecos Gold 24oz Can,Beer,V03,2.1,2.79,12
+K1052,Cantera Especial 12pk,Beer,V03,13.9,17.59,2
+K1053,Cantera Especial 24oz Can,Beer,V03,2.55,3.29,12
+K1054,Lowland IPA 6pk,Beer,V03,8.7,11.09,4
+K1055,Hard Creek Seltzer Variety 12pk,Beer,V03,14.2,17.49,2
+K1056,Hard Creek Seltzer Lime 24oz,Beer,V03,2.3,2.99,12
+K1057,Crisp Route Classic Chips 2.6oz,Salty snacks,V04,1.3,1.99,12
+K1058,Crisp Route BBQ Chips 2.6oz,Salty snacks,V04,1.3,2.09,12
+K1059,Crisp Route Sour Cream Chips 2.6oz,Salty snacks,V04,1.3,1.99,12
+K1060,Fuego Rolled Tortilla Chips 4oz,Salty snacks,V04,1.62,2.49,12
+K1061,Fuego Nacho Chips 3oz,Salty snacks,V04,1.4,2.09,12
+K1062,Puffley Cheese Puffs 3oz,Salty snacks,V04,1.34,2.09,12
+K1063,Trailhead Beef Jerky Original 3oz,Salty snacks,V04,4.6,7.09,8
+K1064,Trailhead Beef Jerky Teriyaki 3oz,Salty snacks,V04,4.6,7.19,8
+K1065,Trailhead Meat Stick,Salty snacks,V04,1.05,1.79,24
+K1066,Saltwell Peanuts 3oz,Salty snacks,V04,0.92,1.49,12
+K1067,Saltwell Sunflower Seeds 5oz,Salty snacks,V04,1.18,1.99,12
+K1068,Crisp Route Pretzels 3oz,Salty snacks,V04,1.2,1.99,12
+K1069,Popwell Kettle Corn 2oz,Salty snacks,V04,1.26,1.99,12
+K1070,Dandy Bar Peanut Chocolate,Candy,V01,0.98,1.99,24
+K1071,Dandy Bar Caramel,Candy,V01,0.98,1.79,24
+K1072,Dandy Bar King Size,Candy,V01,1.52,2.79,18
+K1073,Milo Cups 2pk,Candy,V01,0.98,1.99,24
+K1074,Milo Cups King Size,Candy,V01,1.52,2.79,18
+K1075,Zing Sour Gummies 5oz,Candy,V01,1.44,2.99,12
+K1076,Zing Gummy Bears 5oz,Candy,V01,1.44,2.79,12
+K1077,Frostmint Gum 15ct,Candy,V01,0.86,1.79,10
+K1078,Frostmint Gum Spearmint 15ct,Candy,V01,0.86,1.59,10
+K1079,Brightdrops Hard Candy Roll,Candy,V01,0.62,1.19,20
+K1080,Dandy Bar White Chocolate,Candy,V01,0.98,1.79,24
+K1081,Cocoa Ridge Dark Bar 3oz,Candy,V01,1.9,3.59,12
+K1082,Hill Country Whole Milk Gallon,Dairy,V05,3.3,4.59,4
+K1083,Hill Country 2% Milk Half Gallon,Dairy,V05,2.1,2.99,6
+K1084,Hill Country Chocolate Milk Pint,Dairy,V05,1.12,1.59,12
+K1085,Hill Country Creamer French Vanilla,Dairy,V05,2.4,3.49,6
+K1086,Hill Country String Cheese,Dairy,V05,0.62,0.99,24
+K1087,Hill Country Greek Yogurt Cup,Dairy,V05,0.98,1.49,12
+K1088,Roller Grill Hot Dog,Foodservice,V06,0.58,1.49,48
+K1089,Roller Grill Taquito,Foodservice,V06,0.66,1.59,48
+K1090,Breakfast Taco Bacon Egg,Foodservice,V06,0.94,2.09,24
+K1091,Breakfast Taco Sausage Egg,Foodservice,V06,0.94,2.19,24
+K1092,Kolache Sausage Cheese,Foodservice,V06,0.88,1.99,24
+K1093,Fountain Drink 32oz,Foodservice,V06,0.34,0.79,100
+K1094,Fresh Coffee 16oz,Foodservice,V06,0.31,0.79,100
+K1095,Fresh Coffee 20oz,Foodservice,V06,0.36,0.79,100
+K1096,Pizza Slice Pepperoni,Foodservice,V06,0.84,1.99,24
+K1097,Fresh Donut Glazed,Foodservice,V06,0.4,0.99,24
+K1098,Pantry Bread White Loaf,Grocery,V01,1.6,2.49,6
+K1099,Pantry Eggs Dozen,Grocery,V01,2.3,3.59,6
+K1100,Pantry Instant Noodles Cup,Grocery,V01,0.52,0.99,12
+K1101,Pantry Canned Chili,Grocery,V01,1.5,2.29,12
+K1102,Pantry Cereal Cup,Grocery,V01,1.02,1.79,12
+K1103,Bag Ice 10lb,Grocery,V01,0.95,1.49,20
+K1104,Pantry Paper Towels Roll,Grocery,V01,1.26,1.99,12
+K1105,Pantry Charcoal 8lb,Grocery,V01,4.1,6.49,4
+K1106,RoadPro Motor Oil 5W-30 Qt,Automotive,V01,3.6,6.49,12
+K1107,RoadPro Washer Fluid Gallon,Automotive,V01,1.9,3.49,6
+K1108,RoadPro Fuel Treatment,Automotive,V01,3.2,5.59,12
+K1109,RoadPro Air Freshener Tree,Automotive,V01,0.72,1.49,24
+K1110,RoadPro Phone Charger Cable,Automotive,V01,3.9,6.99,12
+K1111,RoadPro DEF 1 Gallon,Automotive,V01,4.4,7.79,6
+K1112,Reliva Pain Relief 2ct,Health and beauty,V01,0.48,0.99,25
+K1113,Reliva Allergy 2ct,Health and beauty,V01,0.52,1.19,25
+K1114,Reliva Antacid Roll,Health and beauty,V01,0.66,1.29,12
+K1115,Reliva Lip Balm,Health and beauty,V01,0.88,1.99,24
+K1116,Reliva Energy Capsule 2ct,Health and beauty,V01,0.6,1.19,25
+K1117,Reliva Hand Sanitizer 2oz,Health and beauty,V01,0.9,1.79,12

@@ -1,0 +1,538 @@
+{
+  "overall": {
+    "revenue": 759747.19,
+    "grossProfit": 227237.51,
+    "grossMarginPct": 29.91,
+    "units": 237994,
+    "lostUnits": 7742,
+    "lostRevenue": 19625.79,
+    "stockoutRatePct": 3.23
+  },
+  "byStore": [
+    {
+      "store": "S01",
+      "name": "Katy Freeway",
+      "revenue": 348146.14,
+      "grossProfit": 103808.03,
+      "grossMarginPct": 29.82,
+      "units": 107397,
+      "lostUnits": 5147,
+      "lostRevenue": 11779.92,
+      "stockoutRatePct": 4.29
+    },
+    {
+      "store": "S02",
+      "name": "Maple Street",
+      "revenue": 237464.15,
+      "grossProfit": 71164.53,
+      "grossMarginPct": 29.97,
+      "units": 75737,
+      "lostUnits": 1672,
+      "lostRevenue": 5038.96,
+      "stockoutRatePct": 2.96
+    },
+    {
+      "store": "S03",
+      "name": "Route 36",
+      "revenue": 174136.9,
+      "grossProfit": 52264.95,
+      "grossMarginPct": 30.01,
+      "units": 54860,
+      "lostUnits": 923,
+      "lostRevenue": 2806.91,
+      "stockoutRatePct": 2.46
+    }
+  ],
+  "categoryMix": [
+    {
+      "category": "Cigarettes",
+      "revenue": 198861.42,
+      "grossProfit": 28962.98,
+      "marginPct": 14.56
+    },
+    {
+      "category": "Beer",
+      "revenue": 142671.63,
+      "grossProfit": 29057.32,
+      "marginPct": 20.37
+    },
+    {
+      "category": "Packaged beverages",
+      "revenue": 91595.59,
+      "grossProfit": 35596.11,
+      "marginPct": 38.86
+    },
+    {
+      "category": "Salty snacks",
+      "revenue": 65099.25,
+      "grossProfit": 23292.12,
+      "marginPct": 35.78
+    },
+    {
+      "category": "Energy drinks",
+      "revenue": 62323.5,
+      "grossProfit": 23227.22,
+      "marginPct": 37.27
+    },
+    {
+      "category": "Foodservice",
+      "revenue": 57167.94,
+      "grossProfit": 32978.28,
+      "marginPct": 57.69
+    },
+    {
+      "category": "Other tobacco",
+      "revenue": 47279.99,
+      "grossProfit": 13475.19,
+      "marginPct": 28.5
+    },
+    {
+      "category": "Candy",
+      "revenue": 41583.13,
+      "grossProfit": 20236.38,
+      "marginPct": 48.66
+    },
+    {
+      "category": "Dairy",
+      "revenue": 18973.57,
+      "grossProfit": 5651.05,
+      "marginPct": 29.78
+    },
+    {
+      "category": "Automotive",
+      "revenue": 14514.78,
+      "grossProfit": 6510.37,
+      "marginPct": 44.85
+    },
+    {
+      "category": "Grocery",
+      "revenue": 14010.37,
+      "grossProfit": 5283.03,
+      "marginPct": 37.71
+    },
+    {
+      "category": "Health and beauty",
+      "revenue": 5666.02,
+      "grossProfit": 2967.46,
+      "marginPct": 52.37
+    }
+  ],
+  "stockouts": {
+    "lostRevenue": 19625.79,
+    "lostRevenuePerStoreWeek": 467.28071428571434,
+    "stockoutRatePct": 3.23,
+    "byStore": [
+      {
+        "store": "S01",
+        "lostProfit": 4132.49,
+        "rate": 4.29
+      },
+      {
+        "store": "S02",
+        "lostProfit": 1565.5099999999993,
+        "rate": 2.96
+      },
+      {
+        "store": "S03",
+        "lostProfit": 867.5699999999999,
+        "rate": 2.46
+      }
+    ],
+    "top10ShareOfLostProfitPct": 47.76980521112411,
+    "top5": [
+      {
+        "store": "S01",
+        "sku": "K1021",
+        "name": "Ridgeline Cola 20oz",
+        "category": "Packaged beverages",
+        "daysOut": 27,
+        "lostUnits": 660,
+        "lostRevenue": 1313.4,
+        "lostProfit": 508.2
+      },
+      {
+        "store": "S01",
+        "sku": "K1040",
+        "name": "Voltra Zero 16oz",
+        "category": "Energy drinks",
+        "daysOut": 40,
+        "lostUnits": 462,
+        "lostRevenue": 1381.38,
+        "lostProfit": 494.34
+      },
+      {
+        "store": "S01",
+        "sku": "K1025",
+        "name": "Clearfall Water 1L",
+        "category": "Packaged beverages",
+        "daysOut": 36,
+        "lostUnits": 791,
+        "lostRevenue": 1020.39,
+        "lostProfit": 403.41
+      },
+      {
+        "store": "S01",
+        "sku": "K1039",
+        "name": "Voltra Original 16oz",
+        "category": "Energy drinks",
+        "daysOut": 21,
+        "lostUnits": 293,
+        "lostRevenue": 905.37,
+        "lostProfit": 342.81
+      },
+      {
+        "store": "S01",
+        "sku": "K1022",
+        "name": "Ridgeline Diet Cola 20oz",
+        "category": "Packaged beverages",
+        "daysOut": 32,
+        "lostUnits": 383,
+        "lostRevenue": 762.17,
+        "lostProfit": 294.91
+      }
+    ]
+  },
+  "priceDrift": {
+    "openLeaks": 54,
+    "leakToDate": 2392.1200000000017,
+    "leakPerWeek": 299.2199999999999,
+    "avgDaysOpen": 54.888888888888886,
+    "byStore": [
+      {
+        "store": "S01",
+        "leaks": 14,
+        "perWeek": 94.72000000000001
+      },
+      {
+        "store": "S02",
+        "leaks": 26,
+        "perWeek": 157.19000000000005
+      },
+      {
+        "store": "S03",
+        "leaks": 14,
+        "perWeek": 47.31
+      }
+    ],
+    "top5": [
+      {
+        "store": "S01",
+        "sku": "K1042",
+        "name": "Kestrel Energy 12oz",
+        "category": "Energy drinks",
+        "vendor": "V02",
+        "costChangeDate": "2026-09-25",
+        "daysSince": 66,
+        "source": "vendor invoice",
+        "oldCost": 1.84,
+        "newCost": 1.97,
+        "costUpPct": 7.07,
+        "retail": 2.99,
+        "oldMarginPct": 38.46,
+        "newMarginPct": 34.11,
+        "unitsSince": 1207,
+        "leakToDate": 156.91,
+        "leakPerWeek": 16.64,
+        "suggestedRetail": 3.29
+      },
+      {
+        "store": "S02",
+        "sku": "K1000",
+        "name": "Redwood Kings Box",
+        "category": "Cigarettes",
+        "vendor": "V01",
+        "costChangeDate": "2026-10-15",
+        "daysSince": 46,
+        "source": "manufacturer list price",
+        "oldCost": 8.1,
+        "newCost": 8.28,
+        "costUpPct": 2.22,
+        "retail": 9.49,
+        "oldMarginPct": 14.65,
+        "newMarginPct": 12.75,
+        "unitsSince": 558,
+        "leakToDate": 100.44,
+        "leakPerWeek": 15.28,
+        "suggestedRetail": 9.79
+      },
+      {
+        "store": "S01",
+        "sku": "K1060",
+        "name": "Fuego Rolled Tortilla Chips 4oz",
+        "category": "Salty snacks",
+        "vendor": "V04",
+        "costChangeDate": "2026-09-28",
+        "daysSince": 63,
+        "source": "vendor invoice",
+        "oldCost": 1.62,
+        "newCost": 1.73,
+        "costUpPct": 6.79,
+        "retail": 2.49,
+        "oldMarginPct": 34.94,
+        "newMarginPct": 30.52,
+        "unitsSince": 1055,
+        "leakToDate": 116.05,
+        "leakPerWeek": 12.89,
+        "suggestedRetail": 2.79
+      },
+      {
+        "store": "S01",
+        "sku": "K1051",
+        "name": "Pecos Gold 24oz Can",
+        "category": "Beer",
+        "vendor": "V03",
+        "costChangeDate": "2026-09-26",
+        "daysSince": 65,
+        "source": "vendor invoice",
+        "oldCost": 2.1,
+        "newCost": 2.27,
+        "costUpPct": 8.1,
+        "retail": 2.79,
+        "oldMarginPct": 24.73,
+        "newMarginPct": 18.64,
+        "unitsSince": 673,
+        "leakToDate": 114.41,
+        "leakPerWeek": 12.32,
+        "suggestedRetail": 3.09
+      },
+      {
+        "store": "S02",
+        "sku": "K1003",
+        "name": "Harbor Lights Red",
+        "category": "Cigarettes",
+        "vendor": "V01",
+        "costChangeDate": "2026-10-15",
+        "daysSince": 46,
+        "source": "manufacturer list price",
+        "oldCost": 7.2,
+        "newCost": 7.38,
+        "costUpPct": 2.5,
+        "retail": 8.49,
+        "oldMarginPct": 15.19,
+        "newMarginPct": 13.07,
+        "unitsSince": 413,
+        "leakToDate": 74.34,
+        "leakPerWeek": 11.31,
+        "suggestedRetail": 8.79
+      }
+    ]
+  },
+  "invoices": {
+    "invoices": 440,
+    "lines": 3988,
+    "linesWithIssue": 353,
+    "issueRatePct": 8.85,
+    "recoverableAmount": 5683.78,
+    "recoverableLines": 256,
+    "byIssue": [
+      {
+        "issue": "short_shipped_billed_full",
+        "lines": 164,
+        "amount": 4591.500000000001
+      },
+      {
+        "issue": "one_off_overcharge",
+        "lines": 92,
+        "amount": 1092.2800000000004
+      },
+      {
+        "issue": "cost_increase_vs_po",
+        "lines": 97,
+        "amount": 649.1400000000001
+      }
+    ]
+  },
+  "slowMovers": {
+    "count": 23,
+    "tiedUpCost": 1532.0199999999998,
+    "top5": [
+      {
+        "store": "S03",
+        "sku": "K1011",
+        "name": "Ironwood Non-Filter",
+        "category": "Cigarettes",
+        "onHand": 28,
+        "unitsSold30d": 0,
+        "lastSaleDate": "2026-08-31",
+        "tiedUpCost": 217.84
+      },
+      {
+        "store": "S02",
+        "sku": "K1011",
+        "name": "Ironwood Non-Filter",
+        "category": "Cigarettes",
+        "onHand": 25,
+        "unitsSold30d": 1,
+        "lastSaleDate": "2026-10-31",
+        "tiedUpCost": 194.5
+      },
+      {
+        "store": "S03",
+        "sku": "K1108",
+        "name": "RoadPro Fuel Treatment",
+        "category": "Automotive",
+        "onHand": 35,
+        "unitsSold30d": 1,
+        "lastSaleDate": "2026-11-17",
+        "tiedUpCost": 112
+      },
+      {
+        "store": "S01",
+        "sku": "K1108",
+        "name": "RoadPro Fuel Treatment",
+        "category": "Automotive",
+        "onHand": 30,
+        "unitsSold30d": 0,
+        "lastSaleDate": "2026-10-23",
+        "tiedUpCost": 96
+      },
+      {
+        "store": "S02",
+        "sku": "K1054",
+        "name": "Lowland IPA 6pk",
+        "category": "Beer",
+        "onHand": 11,
+        "unitsSold30d": 0,
+        "lastSaleDate": "2026-10-21",
+        "tiedUpCost": 95.7
+      }
+    ]
+  },
+  "shrink": {
+    "total": 20892.87,
+    "byCategory": [
+      {
+        "key": "Cigarettes",
+        "value": 7762.08
+      },
+      {
+        "key": "Energy drinks",
+        "value": 3837.62
+      },
+      {
+        "key": "Other tobacco",
+        "value": 2462.5
+      },
+      {
+        "key": "Beer",
+        "value": 1870.4
+      },
+      {
+        "key": "Packaged beverages",
+        "value": 1540.31
+      },
+      {
+        "key": "Salty snacks",
+        "value": 1180.08
+      },
+      {
+        "key": "Candy",
+        "value": 996.51
+      },
+      {
+        "key": "Foodservice",
+        "value": 461.78
+      },
+      {
+        "key": "Automotive",
+        "value": 331.54
+      },
+      {
+        "key": "Dairy",
+        "value": 186.14
+      },
+      {
+        "key": "Health and beauty",
+        "value": 138.08
+      },
+      {
+        "key": "Grocery",
+        "value": 125.83
+      }
+    ],
+    "byStore": [
+      {
+        "key": "S02",
+        "value": 9800.58
+      },
+      {
+        "key": "S01",
+        "value": 7042.42
+      },
+      {
+        "key": "S03",
+        "value": 4049.87
+      }
+    ],
+    "topSkus": [
+      {
+        "key": "S02|Redwood Kings Box",
+        "value": 893.88
+      },
+      {
+        "key": "S02|Voltra Original 16oz",
+        "value": 568.32
+      },
+      {
+        "key": "S02|Redwood Menthol Box",
+        "value": 557.64
+      },
+      {
+        "key": "S02|Redwood Gold 100s",
+        "value": 467.46
+      },
+      {
+        "key": "S02|Harbor Lights Red",
+        "value": 446.4
+      },
+      {
+        "key": "S02|Harbor Lights Blue",
+        "value": 415.98
+      },
+      {
+        "key": "S01|Redwood Gold 100s",
+        "value": 401.94
+      },
+      {
+        "key": "S02|Canyon Value Red",
+        "value": 366.88
+      },
+      {
+        "key": "S01|Harbor Lights Red",
+        "value": 364.14
+      },
+      {
+        "key": "S01|Redwood Kings Box",
+        "value": 360.54
+      }
+    ],
+    "pctOfRevenue": 2.749976607350137
+  },
+  "forecast": {
+    "overall": {
+      "naiveWapePct": 39.45,
+      "dowAvgWapePct": 31.95
+    },
+    "byStore": [
+      {
+        "store": "S01",
+        "naiveWapePct": 34.57,
+        "dowAvgWapePct": 27.95
+      },
+      {
+        "store": "S02",
+        "naiveWapePct": 41.42,
+        "dowAvgWapePct": 33.53
+      },
+      {
+        "store": "S03",
+        "naiveWapePct": 46.28,
+        "dowAvgWapePct": 37.58
+      }
+    ]
+  },
+  "reorder": {
+    "suggestions": 244,
+    "urgent": 23
+  }
+}

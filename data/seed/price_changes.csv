@@ -1,0 +1,139 @@
+date,store,sku,kind,old,new,source
+2026-09-08,S01,K1045,cost,1.66,1.73,vendor invoice
+2026-09-14,S01,K1043,cost,1.84,1.93,vendor invoice
+2026-09-16,S01,K1034,cost,1.72,1.84,vendor invoice
+2026-09-20,S01,K1071,cost,0.98,1.03,vendor invoice
+2026-09-23,S01,K1068,cost,1.2,1.26,vendor invoice
+2026-09-25,S01,K1042,cost,1.84,1.97,vendor invoice
+2026-09-26,S01,K1045,retail,2.79,2.9,manual price book edit
+2026-09-26,S01,K1051,cost,2.1,2.27,vendor invoice
+2026-09-28,S01,K1060,cost,1.62,1.73,vendor invoice
+2026-09-28,S01,K1100,cost,0.52,0.54,vendor invoice
+2026-09-30,S01,K1056,cost,2.3,2.46,vendor invoice
+2026-10-04,S01,K1073,cost,0.98,1.02,vendor invoice
+2026-10-09,S01,K1016,cost,0.82,0.85,vendor invoice
+2026-10-09,S01,K1073,retail,1.99,2.07,manual price book edit
+2026-10-11,S01,K1062,cost,1.34,1.42,vendor invoice
+2026-10-12,S01,K1026,cost,0.42,0.45,vendor invoice
+2026-10-13,S01,K1100,retail,0.99,1.02,manual price book edit
+2026-10-15,S01,K1000,cost,8.1,8.28,manufacturer list price
+2026-10-15,S01,K1001,cost,8.1,8.28,manufacturer list price
+2026-10-15,S01,K1002,cost,8.1,8.28,manufacturer list price
+2026-10-15,S01,K1003,cost,7.2,7.38,manufacturer list price
+2026-10-15,S01,K1004,cost,7.2,7.38,manufacturer list price
+2026-10-15,S01,K1005,cost,7.2,7.38,manufacturer list price
+2026-10-15,S01,K1006,cost,6.4,6.58,manufacturer list price
+2026-10-15,S01,K1007,cost,6.4,6.58,manufacturer list price
+2026-10-15,S01,K1008,cost,5.3,5.48,manufacturer list price
+2026-10-15,S01,K1009,cost,5.3,5.48,manufacturer list price
+2026-10-15,S01,K1010,cost,5.3,5.48,manufacturer list price
+2026-10-15,S01,K1011,cost,7.6,7.78,manufacturer list price
+2026-10-17,S01,K1085,cost,2.4,2.52,vendor invoice
+2026-10-18,S01,K1000,retail,9.49,9.69,manual price book edit
+2026-10-18,S01,K1001,retail,9.49,9.69,manual price book edit
+2026-10-18,S01,K1002,retail,9.59,9.79,manual price book edit
+2026-10-18,S01,K1003,retail,8.49,8.69,manual price book edit
+2026-10-18,S01,K1004,retail,8.49,8.69,manual price book edit
+2026-10-18,S01,K1005,retail,8.49,8.69,manual price book edit
+2026-10-18,S01,K1006,retail,7.49,7.69,manual price book edit
+2026-10-18,S01,K1007,retail,7.49,7.69,manual price book edit
+2026-10-18,S01,K1008,retail,6.29,6.49,manual price book edit
+2026-10-18,S01,K1009,retail,6.19,6.39,manual price book edit
+2026-10-18,S01,K1010,retail,6.19,6.39,manual price book edit
+2026-10-18,S01,K1011,retail,8.99,9.19,manual price book edit
+2026-10-23,S01,K1107,cost,1.9,2.01,vendor invoice
+2026-10-25,S01,K1085,retail,3.49,3.66,manual price book edit
+2026-10-26,S01,K1028,cost,1.28,1.36,vendor invoice
+2026-10-26,S01,K1076,cost,1.44,1.56,vendor invoice
+2026-10-27,S01,K1097,cost,0.4,0.42,vendor invoice
+2026-11-02,S01,K1070,cost,0.98,1.02,vendor invoice
+2026-11-02,S01,K1076,retail,2.79,3.01,manual price book edit
+2026-11-09,S01,K1070,retail,1.99,2.07,manual price book edit
+2026-09-08,S02,K1045,cost,1.66,1.73,vendor invoice
+2026-09-14,S02,K1043,cost,1.84,1.93,vendor invoice
+2026-09-16,S02,K1034,cost,1.72,1.84,vendor invoice
+2026-09-20,S02,K1071,cost,0.98,1.03,vendor invoice
+2026-09-23,S02,K1068,cost,1.2,1.26,vendor invoice
+2026-09-25,S02,K1042,cost,1.84,1.97,vendor invoice
+2026-09-26,S02,K1045,retail,2.79,2.9,manual price book edit
+2026-09-26,S02,K1051,cost,2.1,2.27,vendor invoice
+2026-09-28,S02,K1060,cost,1.62,1.73,vendor invoice
+2026-09-28,S02,K1100,cost,0.52,0.54,vendor invoice
+2026-09-30,S02,K1056,cost,2.3,2.46,vendor invoice
+2026-10-04,S02,K1073,cost,0.98,1.02,vendor invoice
+2026-10-09,S02,K1016,cost,0.82,0.85,vendor invoice
+2026-10-09,S02,K1073,retail,1.99,2.07,manual price book edit
+2026-10-11,S02,K1062,cost,1.34,1.42,vendor invoice
+2026-10-12,S02,K1026,cost,0.42,0.45,vendor invoice
+2026-10-13,S02,K1100,retail,0.99,1.02,manual price book edit
+2026-10-15,S02,K1000,cost,8.1,8.28,manufacturer list price
+2026-10-15,S02,K1001,cost,8.1,8.28,manufacturer list price
+2026-10-15,S02,K1002,cost,8.1,8.28,manufacturer list price
+2026-10-15,S02,K1003,cost,7.2,7.38,manufacturer list price
+2026-10-15,S02,K1004,cost,7.2,7.38,manufacturer list price
+2026-10-15,S02,K1005,cost,7.2,7.38,manufacturer list price
+2026-10-15,S02,K1006,cost,6.4,6.58,manufacturer list price
+2026-10-15,S02,K1007,cost,6.4,6.58,manufacturer list price
+2026-10-15,S02,K1008,cost,5.3,5.48,manufacturer list price
+2026-10-15,S02,K1009,cost,5.3,5.48,manufacturer list price
+2026-10-15,S02,K1010,cost,5.3,5.48,manufacturer list price
+2026-10-15,S02,K1011,cost,7.6,7.78,manufacturer list price
+2026-10-17,S02,K1085,cost,2.4,2.52,vendor invoice
+2026-10-23,S02,K1107,cost,1.9,2.01,vendor invoice
+2026-10-25,S02,K1085,retail,3.49,3.66,manual price book edit
+2026-10-26,S02,K1028,cost,1.28,1.36,vendor invoice
+2026-10-26,S02,K1076,cost,1.44,1.56,vendor invoice
+2026-10-27,S02,K1097,cost,0.4,0.42,vendor invoice
+2026-11-02,S02,K1070,cost,0.98,1.02,vendor invoice
+2026-11-02,S02,K1076,retail,2.79,3.01,manual price book edit
+2026-11-09,S02,K1070,retail,1.99,2.07,manual price book edit
+2026-09-08,S03,K1045,cost,1.66,1.73,vendor invoice
+2026-09-14,S03,K1043,cost,1.84,1.93,vendor invoice
+2026-09-16,S03,K1034,cost,1.72,1.84,vendor invoice
+2026-09-20,S03,K1071,cost,0.98,1.03,vendor invoice
+2026-09-23,S03,K1068,cost,1.2,1.26,vendor invoice
+2026-09-25,S03,K1042,cost,1.84,1.97,vendor invoice
+2026-09-26,S03,K1045,retail,2.79,2.9,manual price book edit
+2026-09-26,S03,K1051,cost,2.1,2.27,vendor invoice
+2026-09-28,S03,K1060,cost,1.62,1.73,vendor invoice
+2026-09-28,S03,K1100,cost,0.52,0.54,vendor invoice
+2026-09-30,S03,K1056,cost,2.3,2.46,vendor invoice
+2026-10-04,S03,K1073,cost,0.98,1.02,vendor invoice
+2026-10-09,S03,K1016,cost,0.82,0.85,vendor invoice
+2026-10-09,S03,K1073,retail,1.99,2.07,manual price book edit
+2026-10-11,S03,K1062,cost,1.34,1.42,vendor invoice
+2026-10-12,S03,K1026,cost,0.42,0.45,vendor invoice
+2026-10-13,S03,K1100,retail,0.99,1.02,manual price book edit
+2026-10-15,S03,K1000,cost,8.1,8.28,manufacturer list price
+2026-10-15,S03,K1001,cost,8.1,8.28,manufacturer list price
+2026-10-15,S03,K1002,cost,8.1,8.28,manufacturer list price
+2026-10-15,S03,K1003,cost,7.2,7.38,manufacturer list price
+2026-10-15,S03,K1004,cost,7.2,7.38,manufacturer list price
+2026-10-15,S03,K1005,cost,7.2,7.38,manufacturer list price
+2026-10-15,S03,K1006,cost,6.4,6.58,manufacturer list price
+2026-10-15,S03,K1007,cost,6.4,6.58,manufacturer list price
+2026-10-15,S03,K1008,cost,5.3,5.48,manufacturer list price
+2026-10-15,S03,K1009,cost,5.3,5.48,manufacturer list price
+2026-10-15,S03,K1010,cost,5.3,5.48,manufacturer list price
+2026-10-15,S03,K1011,cost,7.6,7.78,manufacturer list price
+2026-10-17,S03,K1085,cost,2.4,2.52,vendor invoice
+2026-10-18,S03,K1000,retail,9.49,9.69,manual price book edit
+2026-10-18,S03,K1001,retail,9.49,9.69,manual price book edit
+2026-10-18,S03,K1002,retail,9.59,9.79,manual price book edit
+2026-10-18,S03,K1003,retail,8.49,8.69,manual price book edit
+2026-10-18,S03,K1004,retail,8.49,8.69,manual price book edit
+2026-10-18,S03,K1005,retail,8.49,8.69,manual price book edit
+2026-10-18,S03,K1006,retail,7.49,7.69,manual price book edit
+2026-10-18,S03,K1007,retail,7.49,7.69,manual price book edit
+2026-10-18,S03,K1008,retail,6.29,6.49,manual price book edit
+2026-10-18,S03,K1009,retail,6.19,6.39,manual price book edit
+2026-10-18,S03,K1010,retail,6.19,6.39,manual price book edit
+2026-10-18,S03,K1011,retail,8.99,9.19,manual price book edit
+2026-10-23,S03,K1107,cost,1.9,2.01,vendor invoice
+2026-10-25,S03,K1085,retail,3.49,3.66,manual price book edit
+2026-10-26,S03,K1028,cost,1.28,1.36,vendor invoice
+2026-10-26,S03,K1076,cost,1.44,1.56,vendor invoice
+2026-10-27,S03,K1097,cost,0.4,0.42,vendor invoice
+2026-11-02,S03,K1070,cost,0.98,1.02,vendor invoice
+2026-11-02,S03,K1076,retail,2.79,3.01,manual price book edit
+2026-11-09,S03,K1070,retail,1.99,2.07,manual price book edit
